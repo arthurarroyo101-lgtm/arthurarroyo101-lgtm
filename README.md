@@ -1,7 +1,7 @@
 # Bem-vindos a minha história!
 
-> Me chamo Arthur Cabral, sou estudante de Ciência de Dados e Inteligência Artificial e investidor.
-Gosto de tecnologia, investimento, programação, e procuro estar sempre estudando para aprender mais.
+> Meu nome é Arthur e sou estudante de Tecnologia em Ciência de Dados e Inteligência Artificial pela Pontifícia Universidade Católica de Goiás (PUC Goiás). Tenho grande interesse em inteligência artificial, ciência de dados e desenvolvimento de soluções tecnológicas.
+
 
 ### 💻 MINHAS TECNOLOGIAS
 <p align="center">
